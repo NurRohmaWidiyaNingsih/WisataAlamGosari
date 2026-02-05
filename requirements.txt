@@ -1,0 +1,58 @@
+# ==========================================
+# WAGOS - Wisata Gosari Gresik
+# Requirements & Dependencies
+# ==========================================
+
+# ===================
+# VERSI STATIS (HTML)
+# ===================
+# Tidak memerlukan instalasi khusus
+# Cukup buka index.html di browser modern
+#
+# Browser yang didukung:
+# - Google Chrome (versi terbaru)
+# - Mozilla Firefox (versi terbaru)
+# - Microsoft Edge (versi terbaru)
+# - Safari (versi terbaru)
+
+# ===================
+# VERSI REACT
+# ===================
+# Persyaratan sistem:
+# - Node.js >= 18.0.0
+# - npm >= 9.0.0 atau yarn >= 1.22.0
+
+# Dependencies (Production):
+# --------------------------
+react==18.3.1
+react-dom==18.3.1
+react-router-dom==7.4.0
+lucide-react==0.475.0
+
+# DevDependencies (Development):
+# ------------------------------
+@vitejs/plugin-react==4.4.1
+autoprefixer==10.4.21
+postcss==8.5.3
+tailwindcss==3.4.17
+vite==6.2.0
+
+# ===================
+# CARA INSTALASI
+# ===================
+# 
+# Untuk versi React:
+# 1. cd wagos-react
+# 2. npm install
+# 3. npm run dev
+#
+# Untuk production build:
+# 1. npm run build
+# 2. npm run preview
+
+# ===================
+# CATATAN
+# ===================
+# File ini untuk dokumentasi.
+# Untuk instalasi sebenarnya, gunakan:
+# npm install (di folder wagos-react)

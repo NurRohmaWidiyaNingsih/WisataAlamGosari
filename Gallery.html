@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WISATA Taman Gresik</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head>
+<body>
+    <div class="barnav" id="barnav">
+        <ul>
+            <li ><a href="index.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Home</a></li>
+            <li><a href="Event.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Event</a></li>
+            <li><a href="About.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">About</a></li>
+            <li><a href="Gallery.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Gallery</a></li>
+            <li><a href="Contact.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Contact</a></li>          
+        </ul>
+    </div>
+    <div class="container">
+        <header>
+            <h2 class="wisata"><a href="index.html">Wisata Gosari Gresik</a></h2>
+            <div class="navbar" id="navbar">
+                <ul>
+                    <li ><a href="index.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Home</a></li>
+                    <li><a href="Event.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Event</a></li>
+                    <li><a href="About.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">About</a></li>
+                    <li><a href="Gallery.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Gallery</a></li>
+                    <li><a href="Contact.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Contact</a></li>         
+                </ul>
+            </div>
+            <div class="toggle_btn">
+                <i class="fa fa-bars" id="barsbtnn"></i>
+            </div>    
+        </header>
+        <form action="">
+            <input type="text" placeholder="Cari..." name="q" id="pencarian">
+            <button type="submit" onclick="search()">Cari</button>
+        </form>
+    </div>
+    <div class="slideBelakang">
+        <div class="slide">
+            <div class="gambar">
+                <img src="1.jpg">
+                <img src="2.jpg">
+                <img src="12.jpg">
+                <img src="4.jpg">   
+            </div>
+            <div class="Hallo">Hallo Rekk</div>
+            <div class="selamat-datang">Selamat Datang di Wisata Gosari Gresik yo rekk!!</div>
+            <div class="detail-belakang">
+                <div class="detail">Detail</div>
+            </div>
+        </div>
+    </div>
+    <div class="dot-slide">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+    <br><br><br><br>
+    <h2 style="text-align: center;">Gallery Wisata Gosari Gresik</h2><br><br>
+    <div class="galleryfoto">
+        <div class="galleryfoto-item">
+            <img src="9.jpeg" alt="Image 1">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="10.jpg" alt="Image 2">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="11.webp" alt="Image 3">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="19.jpg" alt="Image 4">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="13.jpg" alt="Image 5">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="14.jpg" alt="Image 6">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="15.jpg" alt="Image 7">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="16.webp" alt="Image 8">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="17.jpg" alt="Image 9">
+        </div>
+        <div class="galleryfoto-item">
+            <img src="18.jpeg" alt="Image 10">
+        </div>
+    </div>
+    <br><br><br><br>
+    <iframe class="tengah" width="470px" height="470px" src="https://www.youtube.com/embed/QIE0j8dra2I" title="WAGOS WISATA ALAM GOSARI GRESIK TERBARU 2022 | TAMAN BUNGA CAKRADEWI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <div class="popup">
+        <div class="popup-nav">
+            <span class="popup-nav-icon" id="popup-prev">&lt;</span>
+            <span class="popup-nav-icon" id="popup-next">&gt;</span>
+        </div>
+        <div class="popup-content">
+            <span class="popup-close">&times;</span>
+            <img src="" alt="Popup Image" id="popup-image">
+        </div>
+    </div>
+
+<ul class="medsos">
+    <li><a href="https://www.instagram.com/wdyaaa.a_"target="_blank">Instagram</a></li>
+    <li><a href="https://www.youtube.com/@nurrohmawidiyaningsih7683"target="_blank">youtube</a></li>
+    <li><a href="https://www.facebook.com/profile.php?id=100018314524139&mibextid=LQQJ4d"target="_blank">facebook</a></li>
+</ul>
+<br><br><br>
+<!--footer-->
+<footer>
+    <div class="bawah">
+        <small>Copyright &copy; 2023 - By Nur Rohma Widiya Ningsih</small>
+    </div>
+</footer>
+<script src="script.js"></script>
+<script>
+    let slideIndex = 0;
+    showDot ()
+
+    function showDot() {
+        let i;
+        let animasi = document.getElementsByClassName("dot");
+        let dots = document.getElementsByClassName("dot");
+
+        slideIndex++;
+        if (slideIndex > animasi.length) {slideIndex = 1}
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" lingkaran-kecil", "");
+        }
+        dots[slideIndex-1].className += " lingkaran-kecil";
+        setTimeout(showDot, 2000);
+    }
+
+    const Itemgaleri = document.querySelectorAll('.galleryfoto-item');
+        const popup = document.querySelector('.popup');
+        const popupImage = document.getElementById('popup-image');
+        const popupClose = document.querySelector('.popup-close');
+        const popupPrev = document.getElementById('popup-prev');
+        const popupNext = document.getElementById('popup-next');
+
+        let currentIndex = 0;
+
+        Itemgaleri.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                currentIndex = index;
+                const imageSrc = item.querySelector('img').getAttribute('src');
+                popupImage.setAttribute('src', imageSrc);
+                popup.classList.add('active');
+            });
+        });
+
+        popupClose.addEventListener('click', () => {
+            popup.classList.remove('active');
+        });
+
+        popupPrev.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + Itemgaleri.length) % Itemgaleri.length;
+            const imageSrc = Itemgaleri[currentIndex].querySelector('img').getAttribute('src');
+            popupImage.setAttribute('src', imageSrc);
+        });
+
+        popupNext.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % Itemgaleri.length;
+            const imageSrc = Itemgaleri[currentIndex].querySelector('img').getAttribute('src');
+            popupImage.setAttribute('src', imageSrc);
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+                currentIndex = (currentIndex + 1) % Itemgaleri.length;
+                const imageSrc = Itemgaleri[currentIndex].querySelector('img').getAttribute('src');
+                popupImage.setAttribute('src', imageSrc);
+            } else if (e.key === 'ArrowLeft') {
+                currentIndex = (currentIndex - 1 + Itemgaleri.length) % Itemgaleri.length;
+                const imageSrc = Itemgaleri[currentIndex].querySelector('img').getAttribute('src');
+                popupImage.setAttribute('src', imageSrc);
+            }
+        });
+</script>
+
+</body>
+</html>

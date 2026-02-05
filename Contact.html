@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WISATA Taman Gresik</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head>
+<body>
+    <div class="barnav" id="barnav">
+        <ul>
+            <li ><a href="index.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Home</a></li>
+            <li><a href="Event.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Event</a></li>
+            <li><a href="About.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">About</a></li>
+            <li><a href="Gallery.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Gallery</a></li>
+            <li><a href="Contact.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Contact</a></li>          
+        </ul>
+    </div>
+    <div class="container">
+        <header>
+            <h2><a href="index.html">Wisata Gosari Gresik</a></h2>
+            <div class="navbar" id="navbar">
+                <ul>
+                    <li ><a href="index.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Home</a></li>
+                    <li><a href="Event.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Event</a></li>
+                    <li><a href="About.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">About</a></li>
+                    <li><a href="Gallery.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Gallery</a></li>
+                    <li><a href="Contact.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Contact</a></li>          
+                </ul>
+            </div>
+            <div class="toggle_btn">
+                <i class="fa fa-bars" id="barsbtnn"></i>
+            </div>
+        </header>
+        <form action="">
+            <input type="text" placeholder="Cari..." name="q" id="pencarian">
+            <button type="submit" onclick="search()">Cari</button>
+        </form>
+    </div>
+    <div class="slideBelakang">
+        <div class="slide">
+            <div class="gambar">
+                <img src="1.jpg">
+                <img src="2.jpg">
+                <img src="12.jpg">
+                <img src="4.jpg">   
+            </div>
+            <div class="Hallo">Hallo Rekk</div>
+            <div class="selamat-datang">Selamat Datang di Wisata Gosari Gresik yo rekk!!</div>
+            <div class="detail-belakang">
+                <div class="detail">Detail</div>
+            </div>
+        </div>
+    </div>
+    <div class="dot-slide">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+<section class="about">
+    
+<h2>Contact</h2>
+    <div class="contactmaps">
+        <div class="maps">
+            <iframe class="peta" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1980.3177266130413!2d112.50437625803345!3d-6.934100298747519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e77e6c768199d6b%3A0xd9b61dc81c51dca1!2sWagos%20Wisata%20Alam%20Gosari!5e0!3m2!1sid!2sid!4v1679238910581!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="rinciancontact">
+            <h3>KBS Saat Ini</h3>
+            <ul>
+                <li>Cuaca : <span id="cuaca"></span></li>
+                <li>Kecepatan Angin : <span id="angin"></span></li>
+                <li>Suhu : <span id="suhu"></span></li>
+                <div class="weather-icon"></div>
+            </ul>
+            <h3>Peta Perjalanan</h3>
+            <p>Lokasi: Gosari, Ujungpangkah, Gresik, Jawa Timur 61154.</p>
+            <p>Phone: 0822-2862-1591</p>
+        </div>
+    </div>
+    <h2>Silahkan Berikan Komentar Anda</h2>
+	<form>
+		<label for="nama">Nama:</label><br>
+		<input type="text" id="nama" name="nama"><br><br>
+		<label for="email">Email:</label><br>
+		<input type="email" id="email" name="email"><br><br>
+		<label for="komentar">Komentar:</label><br>
+		<textarea id="komentar" name="komentar" rows="5" cols="50"></textarea><br><br>
+		<input type="submit" value="Kirim">
+	</form>
+<ul class="medsos">
+    <li><a href="https://www.instagram.com/wdyaaa.a_"target="_blank">Instagram</a></li>
+    <li><a href="https://www.youtube.com/@nurrohmawidiyaningsih7683"target="_blank">youtube</a></li>
+    <li><a href="https://www.facebook.com/profile.php?id=100018314524139&mibextid=LQQJ4d"target="_blank">facebook</a></li>
+</ul>
+
+<!--footer-->
+<footer>
+    <div class="bawah">
+        <small>Copyright &copy; 2023 - By Nur Rohma Widiya Ningsih</small>
+    </div>
+</footer>
+<script src="script.js"></script>
+<script>
+    let slideIndex = 0;
+    showDot ()
+
+    function showDot() {
+        let i;
+        let animasi = document.getElementsByClassName("dot");
+        let dots = document.getElementsByClassName("dot");
+
+        slideIndex++;
+        if (slideIndex > animasi.length) {slideIndex = 1}
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" lingkaran-kecil", "");
+        }
+        dots[slideIndex-1].className += " lingkaran-kecil";
+        setTimeout(showDot, 2000);
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WISATA Taman Gresik</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+</head>
+<body>
+    <div class="barnav" id="barnav">
+        <ul>
+            <li ><a href="index.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Home</a></li>
+            <li><a href="Event.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Event</a></li>
+            <li><a href="About.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">About</a></li>
+            <li><a href="Gallery.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Gallery</a></li>
+            <li><a href="Contact.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Contact</a></li>          
+        </ul>
+    </div>
+    <div class="container">
+        <header>
+            <h2><a href="index.html">Wisata Gosari Gresik</a></h2>
+            <div class="navbar" id="navbar">
+                <ul>
+                    <li ><a href="index.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Home</a></li>
+                    <li><a href="Event.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Event</a></li>
+                    <li><a href="About.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">About</a></li>
+                    <li><a href="Gallery.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Gallery</a></li>
+                    <li><a href="Contact.html" onmouseover="gantiwarna(this)"onmouseout="gantiwarna(this)">Contact</a></li>          
+                </ul>
+            </div>
+            <div class="toggle_btn">
+                <i class="fa fa-bars" id="barsbtnn"></i>
+            </div>
+        </header>
+        <form action="">
+            <input type="text" placeholder="Cari..." name="q" id="pencarian">
+            <button type="submit" onclick="search()">Cari</button>
+        </form>
+    </div>
+    <div class="slideBelakang">
+        <div class="slide">
+            <div class="gambar">
+                <img src="1.jpg">
+                <img src="2.jpg">
+                <img src="12.jpg">
+                <img src="4.jpg">   
+            </div>
+            <div class="Hallo">Hallo Rekk</div>
+            <div class="selamat-datang">Selamat Datang di Wisata Gosari Gresik yo rekk!!</div>
+            <div class="detail-belakang">
+                <div class="detail">Detail</div>
+            </div>
+        </div>
+    </div>
+    <div class="dot-slide">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+<section class="about"><br><br>
+        <h2 style="text-align: center;">Wisata Gosari(WAGOS)</h2><br><br>
+        <p>Keluargane, Kancane, dijak kabeh yo rekk. Ngejak ayang yo gapopo, tempatte syahdu pol gae ngedate mbi ayang.</p><br><br>
+        <p> Selain isok gae ngedate, WAGOS yo akeh jajananne lo rekk. Bagi kalian sg senengane kulineran ndok gon ngalam yo iki cuocok,
+            ga diragukno mane kenikmatan mangan kuliner disambi ndelok pemandangan sg memanjakan mata.
+        </p><br><br>
+        <h2>Ndang rekk, Gasss mrene!</h2>
+        <img class="tengah" src="https://j.top4top.io/p_2625rtnu10.jpg">
+</section>
+<ul class="medsos">
+    <li><a href="https://www.instagram.com/wdyaaa.a_"target="_blank">Instagram</a></li>
+    <li><a href="https://www.youtube.com/@nurrohmawidiyaningsih7683"target="_blank">youtube</a></li>
+    <li><a href="https://www.facebook.com/profile.php?id=100018314524139&mibextid=LQQJ4d"target="_blank">facebook</a></li>
+</ul>
+<div clas="clear"></div>
+<!--footer-->
+<footer>
+    <div class="bawah">
+        <small>Copyright &copy; 2023 - By Nur Rohma Widiya Ningsih</small>
+    </div>
+</footer>
+<script src="script.js"></script>
+<script>
+    let slideIndex = 0;
+    showDot ()
+
+    function showDot() {
+        let i;
+        let animasi = document.getElementsByClassName("dot");
+        let dots = document.getElementsByClassName("dot");
+
+        slideIndex++;
+        if (slideIndex > animasi.length) {slideIndex = 1}
+        for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" lingkaran-kecil", "");
+        }
+        dots[slideIndex-1].className += " lingkaran-kecil";
+        setTimeout(showDot, 2000);
+    }
+</script>
+</body>
+</html>
