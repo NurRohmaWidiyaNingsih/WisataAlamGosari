@@ -21,6 +21,7 @@ export function Navbar() {
     { name: 'Event', path: '/event' },
     { name: 'About', path: '/about' },
     { name: 'Gallery', path: '/gallery' },
+    { name: 'Tiket', path: '/tickets' },
     { name: 'Contact', path: '/contact' },
   ]
 

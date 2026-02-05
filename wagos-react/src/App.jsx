@@ -5,6 +5,7 @@ import About from './pages/About'
 import Event from './pages/Event'
 import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
+import Tickets from './pages/Tickets'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
           <Route path="/event" element={<Event />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/tickets" element={<Tickets />} />
         </Routes>
       </Layout>
     </Router>
