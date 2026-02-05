@@ -10,7 +10,8 @@ import {
   Sparkles,
   Heart,
   Users,
-  Palette
+  Palette,
+  Ticket
 } from 'lucide-react'
 
 // Activities Data
@@ -300,13 +301,22 @@ export default function Event() {
           <p className="text-white/90 text-lg mb-8 max-w-2xl mx-auto">
             Ajak keluarga, teman, atau pasanganmu untuk menikmati semua aktivitas seru di WAGOS!
           </p>
-          <Link
-            to="/contact"
-            className="inline-flex items-center px-8 py-4 bg-white text-accent-700 font-semibold rounded-full hover:bg-accent-50 transition-all duration-300 shadow-lg hover:shadow-xl"
-          >
-            Lihat Lokasi
-            <ArrowRight className="w-5 h-5 ml-2" />
-          </Link>
+          <div className="flex flex-wrap justify-center gap-4">
+            <Link
+              to="/tickets"
+              className="inline-flex items-center px-8 py-4 bg-white text-accent-700 font-semibold rounded-full hover:bg-accent-50 transition-all duration-300 shadow-lg hover:shadow-xl"
+            >
+              <Ticket className="w-5 h-5 mr-2" />
+              Beli Tiket Sekarang
+            </Link>
+            <Link
+              to="/contact"
+              className="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white font-semibold rounded-full hover:bg-white/10 transition-all duration-300"
+            >
+              Lihat Lokasi
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </Link>
+          </div>
         </div>
       </section>
     </div>
